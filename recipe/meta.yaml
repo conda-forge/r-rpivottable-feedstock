@@ -3,7 +3,7 @@
 
 package:
   name: r-rpivottable
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c5cb25dad69919ca02e13bbde94327f2d6abd285d82ec49f43af6876d71f1b2c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
 
   rpaths:
